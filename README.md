@@ -55,3 +55,39 @@ Add genuine screenshots with all private or identifying data removed.
 ## Source Code
 
 Add exported source only after checking for secrets, API keys, passwords, private user data, licensing restrictions, and platform export requirements.
+
+# Happy Fast Order Pro
+
+**Product Ordering & Cashier Management System**
+
+- **Live demo:** https://happy-fast-order-pro.base44.app
+- **Developer:** Lim Qi Yue
+- **Project type:** Web application
+- **Status:** Live demonstration
+
+## Overview
+
+A web application focused on product ordering and cashier-management workflows.
+
+## Confirmed Core Areas
+
+- Product ordering
+- Cashier management
+
+Add more details only after verifying the current application. Do not claim inventory, payment processing, receipts, or sales analytics unless implemented.
+
+## Technology Stack
+
+To be completed after inspecting the exported source code. Do not guess the framework, backend, database, payment provider, or API integrations.
+
+## My Contribution
+
+Describe accurately your personal role in planning, interface design, workflow configuration, implementation, testing, and deployment. State where Base44, AI tools, templates, or third-party services assisted.
+
+## Screenshots
+
+Add genuine screenshots with customer details and other private information removed.
+
+## Source Code
+
+Add exported source only after checking for API keys, passwords, personal information, licensing restrictions, and platform export requirements.
